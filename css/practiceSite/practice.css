@@ -1,0 +1,60 @@
+@import url("https://use.typekit.net/jem2hyd.css");
+
+
+.layout {
+  display: grid;
+  grid-template-columns: 200px 1fr;
+  height: 100vh;
+  background-color: lavender;
+}
+
+
+input[type="radio"] {
+  display: none;
+}
+
+
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  background: #583769;
+}
+
+.sidebar label {
+  padding: 16px;
+  color: white;
+  cursor: pointer;
+}
+
+.sidebar label:hover {
+  background: #644176;
+}
+
+
+.content {
+  padding: 24px;
+}
+
+.panel {
+  display: none;
+}
+
+.panel img {
+  max-width: 100%;
+  display: block;
+  margin-bottom: 12px;
+}
+
+
+#project1:checked ~ .content .p1,
+#project2:checked ~ .content .p2,
+#project3:checked ~ .content .p3 {
+  display: block;
+}
+
+
+#project1:checked ~ .sidebar label[for="project1"],
+#project2:checked ~ .sidebar label[for="project2"],
+#project3:checked ~ .sidebar label[for="project3"] {
+  background: #9f82b8;
+}
