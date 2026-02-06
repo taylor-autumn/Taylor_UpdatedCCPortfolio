@@ -1,0 +1,338 @@
+@import url("https://use.typekit.net/jem2hyd.css");
+
+/* ------------------ Global Reset ------------------ */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ------------------ Body ------------------ */
+body {
+    background-color: rgb(194, 161, 231);
+    background-image: url("css/images/BG1.jpg");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    background-position: center top;
+    background-attachment: fixed;
+    font-family: "argent-pixel-cf", sans-serif;
+    /* overflow-x: hidden; */
+}
+
+/* ------------------ Headings ------------------ */
+h1 {
+    padding-left: 20px;
+    font-family: "argent-pixel-cf", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 100px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+/* ------------------ Info Text ------------------ */
+.info {
+    padding-left: 20px;
+    color: rgb(255, 255, 255);
+    font-family: "argent-pixel-cf", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 30px;
+    margin-top: 20px;
+}
+
+.font{
+    color: black;
+    font-family: "argent-pixel-cf", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 30px;
+}
+
+.moreInfo{
+    padding-left: 40px;
+    font-family: "argent-pixel-cf", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 25px;
+    margin-top: 20px;
+    color: rgb(247, 222, 255);
+}
+
+/* ------------------ Start Section ------------------ */
+.start {
+    border-bottom: 2px solid white;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+.projectLine{
+    border-bottom: 2px solid white;
+    padding-bottom: 20px;
+    margin-bottom: 20px;
+    width: 100%;
+}
+
+/*-------------------End Section ---------------------*/
+.end{
+    padding-left: 20px;
+    text-align: center;
+    font-family: "argent-pixel-cf", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    width: 100%;
+    color: rgb(255, 255, 255);
+    font-size: 40px;
+    margin-top: 20px;
+    border-bottom: 2px solid white;
+    border-top: 2px solid white;
+    padding-bottom: 10px;
+    padding-top: 10px;
+    margin-bottom: 20px;
+}
+
+/* ------------------ Navigation Box ------------------ */
+.box {
+    display: flex;
+    padding: 0 20px;
+    align-items: center;
+    background-color: rgba(194, 161, 231, 0.8);
+    width: 100%;
+    height: 60px;
+    gap: 50px;
+    justify-content: space-evenly;
+    margin-bottom: 20px;
+}
+
+.box-link {
+    display: flex;
+    font-size: 30px;
+    line-height: 60px;
+    text-decoration: none;
+    color: rgb(53, 22, 66);
+    opacity: 0.8;
+    transition: all 0.3s ease;
+    font-family: "pixelify-sans", sans-serif;
+    font-weight: 400;
+}
+
+.box-link:hover {
+    transform: scale(1.2);
+    opacity: 1;
+}
+
+/* ----------------- Endless Carouseol ---------------- */
+
+.carousel{
+    margin: 100px auto;
+    width: 100%;
+    display: flex;
+    overflow-x: auto;
+}
+.carousel::-webkit-scrollbar{
+    display: none;
+}
+
+.group{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1em;
+    animation: spin 15s infinite linear;
+    padding-right: 1em;
+}
+
+.card{
+    flex: 0 0 5em;
+    height: 5em;
+    border: 1px solid white;
+    padding: 1em;
+    /* no background-color: none; */
+    font-size: 3rem;
+    border-radius: .2em;
+    text-align: center;
+    align-content: center;
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: cover;
+}
+
+.sketch1{
+    background-image: url("css/images/faceGenerator.png");
+}
+
+.sketch2{
+    background-image: url("css/images/stageGame.png");
+}
+
+.sketch3{
+    background-image: url("css/images/map.png");
+}
+
+.sketch4{
+    background-image: url("css/images/lostPlace.png");
+}
+
+.sketch5{
+    background-image: url("css/images/dataPortrait.png");
+}
+
+.sketch6{
+    background-image: url("css/images/illusions.png");
+}
+
+.sketch7{
+    background-image: url("css/images/corpse.png");
+}
+
+.sketch8{
+    background-image: url("css/images/portPic.png");
+}
+
+@keyframes spin{
+    from {translate: 0;}
+    to {translate: -100%;}
+}
+
+/* ------------------ Iframe Styling ------------------ */
+.frame {
+    border-radius: 20px;
+    width: 400px;
+    height: 400px;
+    border: none;
+    display: block;
+    overflow: hidden;
+    margin: 10px auto 5px auto;
+}
+
+/* ------------------ Iframe Project Row ------------------ */
+.iframe-project-row {
+    display: flex;
+    flex-wrap: wrap;           /* allows stacking on small screens */
+    justify-content: center;   /* center content horizontally */
+    align-items: flex-start;
+    padding: 10px 20px;        /* smaller padding */
+    width: 100%;
+}
+
+.iframe-project-row .frame {
+    width: 100%;               /* allows iframe to shrink on small screens */
+    max-width: 500px;          /* keeps original size on large screens */
+    height: 410px;             /* fixed height */
+    border-radius: 20px;
+    margin: 0;                 /* remove the auto margins causing gap */
+}
+
+.iframe-project-row .project-text {
+    flex: 1 1 300px;           /* flexible width */
+    max-width: 100%;          /* prevents text from growing too large */
+    min-width: 250px;           /* keeps text readable */
+}
+
+/* ------------------ Back Link ------------------ */
+a.back-link {
+    display: inline-block;
+    margin: 20px;
+    font-family: "pixelify-sans", sans-serif;
+    font-size: 24px;
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+    opacity: 0.8;
+    transition: all 0.3s ease;
+}
+
+a.back-link:hover {
+    transform: scale(1.1);
+    opacity: 1;
+}
+
+     /* projects page shit   --------------------- */
+
+.project-row {
+    /* display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 20px;
+    flex-wrap: wrap;
+    padding: 40px 20px;
+    width: 100%; */
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;   /* allows text to go below image on smaller screens */
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.project-text {
+    /* max-width: 100%; */
+    flex: 1 1 300px; /* grow/shrink, min width 300px */
+    min-width: 250px; /* prevents it from getting too narrow */
+    max-width: 100%;  /* don’t overflow container */
+    box-sizing: border-box;
+}
+
+.project-text p {
+    margin-bottom: 15px;
+}
+
+.project-text a {
+    color: #fff;
+    text-decoration: underline;
+}
+
+.project-img {
+    /* width: 350px;
+    height: auto;
+    border-radius: 20px; */
+    max-width: 100%; /* scales down if screen is narrow */
+    height: auto;
+    border-radius: 20px;
+}
+
+.abt-img{
+    width: 350px;
+    height: 600px;
+    border-radius: 20px;
+}
+
+.project-right {
+    justify-content: flex-end;
+
+}
+
+.project-right .project-text {
+    text-align: right;
+}
+
+.project-left .project-text {
+    text-align: left;
+    
+}
+
+.project-left {
+    justify-content: flex-start;
+}
+
+/* Make only this specific iframe wider */
+.iframe-project-row.project-left .frame.projectFace {
+    width: 500px;   /* wider */
+    max-width: 100%; /* ensures it doesn’t overflow container */
+    height: 500px;  /* taller */
+}
+
+.iframe-project-row.project-left .frame.illusions {
+    width: 600px;   /* wider */
+    max-width: 100%; /* ensures it doesn’t overflow container */
+    height: 500px;  /* taller */
+}
+
+.iframe-project-row.project-left .frame.corpse {
+    width: 500px;   /* wider */
+    max-width: 100%; /* ensures it doesn’t overflow container */
+    height: 900px;  /* taller */
+}
+
+.website{
+    border: 2px solid white;
+}

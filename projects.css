@@ -1,0 +1,129 @@
+@import url("https://use.typekit.net/jem2hyd.css");
+
+
+.container{
+    display:grid;
+    grid-template-columns: 200px 1fr 1fr 1fr 1fr;
+    gap: 10px;
+    grid-template-areas:
+    "header header header header header"
+    "sidebar main main main main"
+    "footer footer footer footer footer";
+    
+
+}
+
+.grid{
+    font-size: 30px;
+    font-weight: 300;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 300px;
+}
+
+.header{
+    background-color: rgb(130, 95, 153);
+    grid-area: header;
+    height: 270px;
+    border: 1px solid white;
+}
+
+.main{
+    background-color: rgb(173, 148, 196);
+    grid-area: main;
+    height: auto;
+    min-height: 600px;
+    border: 1px solid white;
+    justify-content: flex-start;
+    align-items: flex-start;
+    padding: 40px;
+    box-sizing: border-box;
+}
+
+.project {
+    display: none;
+    color: white;
+}
+
+.project img {
+    max-width: 100%;
+    width: auto;
+    min-width: 400px;
+    height: 400px;
+    margin-bottom: 20px;
+    border: 1px solid white;
+}
+
+.footer{
+    background-color: rgb(130, 95, 153);
+    color: white;
+    text-align: center;
+    grid-area: footer;
+    height: 100px;
+    border: 1px solid white;
+}
+
+.sidebar{
+    grid-area: sidebar;
+    height: auto;
+    min-height: 600px;
+    flex-direction: column;
+    border: 1px solid white;
+    background-color: #583769;
+    justify-content: flex-start;
+    align-items: stretch;
+    padding: 20px;
+    gap: 10px;
+}
+
+.sidebar label {
+    font-size: 20px;
+    color: white;
+    cursor: pointer;
+    padding: 10px;
+}
+
+.sidebar label:hover {
+    background-color: #644176;
+}
+
+.container input[type="radio"] {
+    display: none;
+}
+
+
+
+#p1:checked ~ .main .p1,
+#p2:checked ~ .main .p2,
+#p3:checked ~ .main .p3,
+#p4:checked ~ .main .p4,
+#p5:checked ~ .main .p5,
+#p6:checked ~ .main .p6,
+#p7:checked ~ .main .p7,
+#p8:checked ~ .main .p8,
+#p9:checked ~ .main .p9,
+#p10:checked ~ .main .p10,
+#p11:checked ~ .main .p11,
+#p12:checked ~ .main .p12,
+#p13:checked ~ .main .p13,
+#p14:checked ~ .main .p14 {
+    display: block;
+}
+
+#p1:checked ~ .sidebar label[for="p1"],
+#p2:checked ~ .sidebar label[for="p2"],
+#p3:checked ~ .sidebar label[for="p3"],
+#p4:checked ~ .sidebar label[for="p4"],
+#p5:checked ~ .sidebar label[for="p5"],
+#p6:checked ~ .sidebar label[for="p6"],
+#p7:checked ~ .sidebar label[for="p7"],
+#p8:checked ~ .sidebar label[for="p8"],
+#p9:checked ~ .sidebar label[for="p9"],
+#p10:checked ~ .sidebar label[for="p10"],
+#p11:checked ~ .sidebar label[for="p11"],
+#p12:checked ~ .sidebar label[for="p12"],
+#p13:checked ~ .sidebar label[for="p13"],
+#p14:checked ~ .sidebar label[for="p14"] {
+    background-color: #9f82b8;
+}
